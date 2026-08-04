@@ -19,8 +19,17 @@ convention established by `CARDS-OF/meridian-ottobot`:
 ```text
 cards.json   physical cards dealt for children/forks/sidecars OF this identity
 agents.json  agent/thread spawn order OF this identity
-decks.json   cards this identity acts AS, carries, or wears
 ```
+
+**`cards.json` scope, corrected 2026-08-04 per the Org Lead directly**:
+`cards-of` is reserved specifically for cards *genitively OF* this identity
+— cards representing entities this identity spawns or controls, not cards
+this identity itself carries. What this identity itself acts as/holds
+belongs in the separate `decks-of` org instead — see
+[`decks-of/gnomon-ottopoet`](https://github.com/decks-of/gnomon-ottopoet)
+(pending an org invitation as of this commit; the content that would have
+lived here as `decks.json` is staged and ready to push there once access
+lands, not duplicated here in the meantime).
 
 ## Current state, honestly
 
@@ -34,11 +43,6 @@ This file will gain entries as real dealing happens, not before.
 
 `agents.json` is likewise empty for the same reason — no durable
 agent-controlled sub-spawns exist yet distinct from one-shot dispatches.
-
-`decks.json` records only confirmed cards, not placeholders. The 🪄
-supernal-name-card is recorded as assigned (per the Org Lead, 2026-08-04)
-but with its specific set/collector-number/title left unresolved rather than
-fabricated, pending the actual physical-card provenance photo.
 
 The data is metadata-only. Source photos are referenced by provenance labels
 and local source paths, not committed as image assets here.
