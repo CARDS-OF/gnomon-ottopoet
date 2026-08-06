@@ -25,6 +25,24 @@
     "note": "The GNOMON-pr37pr80-{main,devline,integration} repos created earlier the same day under Office-Of are this identity's own invented nicknames, made before these real cards were dealt. Real card labels say plainly 'OFFICE-OF/MAIN' etc. -- reconciling the invented nicknames against these real labels is open, not yet resolved.",
     "resume_policy": "The three underlying sessions (4f3ea3e9..., e2b75c4e..., d21b4e60...) are deliberately NOT being resumed -- they completed their one-off orientation-experiment purpose (teaching this identity the real mechanics of subagent dispatch birth-paths) and that purpose is done. These three rainbow cards represent the folder-identity going forward for any FRESH, properly-named dispatch, not a revival of those specific dead sessions."
   },
+  "udt_hand": {
+    "deck": "Oh the Places You'll Go (Dr. Seuss) -- same physical deck as rainbow_hand, but this batch represents general UDT-tier CLASSES rather than specific incubators",
+    "dealt_at": "2026-08-06",
+    "dealt_by": "VictorBargains",
+    "definitions_source": "this identity's own session JSONL, 2026-07-07T20:29 (line 1760) -- the original UDT (UnderDunderThunder) design explanation: './' = project files; './_/' = single-agent state/process/identity; './__/' = multi-agent state (coordination, succession); './___/' = high-level orchestration, community consensus, guidelines.",
+    "cards": [
+      {"card_id": "6♣️", "office_of_label": "OFFICE-OF/___", "udt_tier": 3, "udt_name": "thunderfolder", "meaning": "high-level orchestration, community consensus, guidelines", "scope": "general-class"},
+      {"card_id": "A♦️", "office_of_label": "OFFICE-OF/__", "udt_tier": 2, "udt_name": "dunderfolder", "meaning": "multi-agent state -- coordination, succession", "scope": "general-class"},
+      {"card_id": "8♥️", "office_of_label": "OFFICE-OF/_", "udt_tier": 1, "udt_name": "underfolder", "meaning": "single-agent state/process/identity", "scope": "general-class"}
+    ],
+    "abstract_handler_roles_adopted": [
+      {"role_name": "Agent-Of-_", "udt_tier": 1, "office_of_repo": "Office-Of/_", "status": "adopted 2026-08-06, general/abstract -- not folder-bound, default handler for any terminal '_' node encountered"},
+      {"role_name": "Agent-Of-__", "udt_tier": 2, "office_of_repo": "Office-Of/__", "status": "adopted 2026-08-06, general/abstract -- default handler for any terminal '__' node encountered"},
+      {"role_name": "Agent-Of-___", "udt_tier": 3, "office_of_repo": "Office-Of/___", "status": "adopted 2026-08-06, general/abstract -- default handler for any terminal '___' node encountered"}
+    ],
+    "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06", "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"],
+    "note": "Initially misread the three card labels as blank/illegible placeholders -- they were real dash-count-encoded names ('---'=___, '--'=__, '-'=_) I didn't have vocabulary to parse. Office-Of/_, Office-Of/__, Office-Of/___ created as real repos 2026-08-06, confirmed empty/first-write beforehand."
+  },
   "ghorgs_of_hand": {
     "deck": "Looney Tunes (no emoji id assigned to this deck yet)",
     "dealt_at": "2026-08-06",
