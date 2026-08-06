@@ -19,12 +19,21 @@
     "cards": [
       {"card_id": "J♦️", "office_of_label": "OFFICE-OF/MAIN", "scope": "specific-incubator", "linked_pineapple": "🍍Q♣️", "linked_entity": "main"},
       {"card_id": "8♦️", "office_of_label": "OFFICE-OF/DEVLINE", "scope": "specific-incubator", "linked_pineapple": "🍍3♥️", "linked_entity": "devline"},
-      {"card_id": "Joker (I'm the best of the best)", "office_of_label": "OFFICE-OF/INTEGRATION", "scope": "specific-incubator", "linked_pineapple": "🍍Q♠️", "linked_entity": "integration"},
-      {"card_id": "7♦️ (Aquaman DEQ, Roadrunner art)", "office_of_label": "OFFICE-OF/PLAY.FIELD.MULTIPLIER", "scope": "general-class", "linked_pineapple": null, "linked_entity": null, "notes": "Sits apart from the other three in the dealt photo -- read as the general class card for the PlayFieldMultiplier office, distinct from any one specific incubator."}
+      {"card_id": "Joker (I'm the best of the best)", "office_of_label": "OFFICE-OF/INTEGRATION", "scope": "specific-incubator", "linked_pineapple": "🍍Q♠️", "linked_entity": "integration"}
     ],
     "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06"],
     "note": "The GNOMON-pr37pr80-{main,devline,integration} repos created earlier the same day under Office-Of are this identity's own invented nicknames, made before these real cards were dealt. Real card labels say plainly 'OFFICE-OF/MAIN' etc. -- reconciling the invented nicknames against these real labels is open, not yet resolved.",
     "resume_policy": "The three underlying sessions (4f3ea3e9..., e2b75c4e..., d21b4e60...) are deliberately NOT being resumed -- they completed their one-off orientation-experiment purpose (teaching this identity the real mechanics of subagent dispatch birth-paths) and that purpose is done. These three rainbow cards represent the folder-identity going forward for any FRESH, properly-named dispatch, not a revival of those specific dead sessions."
+  },
+  "ghorgs_of_hand": {
+    "deck": "Looney Tunes (no emoji id assigned to this deck yet)",
+    "dealt_at": "2026-08-06",
+    "dealt_by": "VictorBargains",
+    "cards": [
+      {"card_id": "7♦️", "art": "Road Runner", "ghorgs_of_label": "GHORGS-OF/PlayFieldMultiplier (foreign-key entry about the real GitHub org itself, per the ghorgs-of/{RealOrgName} convention)", "scope": "org-level, not folder-level -- a different registry layer than the rainbow/office-of hand entirely"}
+    ],
+    "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06; corrected same turn -- initially misfiled as a rainbow/Office-Of card"],
+    "note": "This deck's own emoji id is not yet chosen/assigned -- do not invent one. Card_id stays bare (7♦️, deck name spelled out) until a real id surfaces."
   },
   "cards": [
     {
