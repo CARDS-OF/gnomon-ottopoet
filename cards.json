@@ -33,19 +33,20 @@
     },
     {
       "deal_index": 2,
-      "card_id": "🍍3♥️/AS/🔱(TBD)/AS/NETZACH/AS/DEVOPS/ONGOING/",
+      "card_id": "🍍3♥️/AS/AO_PFM-primary/AS/NETZACH/AS/DEVOPS/ONGOING/",
       "card_id_bare": "🍍3♥️",
       "entity": "devline",
       "session_id": "e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d",
       "agent_spawn_index": 2,
       "tree_house": "N7",
       "tree_house_name": "NETZACH",
-      "simulates_native_agent": null,
+      "simulates_native_agent": "AO_PFM-primary (victorb@OTTOBOT, Codex session 019f4828-e1aa-7a40-b957-5e8a4332986a, cwd ~/.AWG26/.AO/PlayFieldMultiplier, branch feat/instance-identification-event-aware)",
       "status": "durable-subagent-experiment-branch",
-      "grounding": "own-casting",
-      "notes": "Second real pineapple card dealt. NETZACH chosen deliberately on the same mercy pillar as CHESED (one row down) to keep devline's ongoing-accumulation character thematically paired with main's DevOps/Execution card -- this specific role/sefira pairing is my own casting decision, not discovered in prior history. No native agent identified to simulate; left honestly TBD rather than invented. Superseded an earlier, ungrounded CHOKMAH guess.",
+      "grounding": "real-precedent",
+      "notes": "Second real pineapple card dealt. NETZACH kept on the mercy pillar (thematically paired with main/CHESED). The native-agent slot is no longer invented: identified 2026-08-06 via this identity's own session JSONL (line 1829, 2026-07-07) -- the 'primary ~/.AWG26/.AO/PlayFieldMultipler agent AKA AO_PFM on OTTOBOT under my main victorb account,' who created skill-of/instance-identification. Predates dashborg entirely, per the Org Lead directly. Assigned to devline rather than integration because the documented work (creating a foundational skill) matches devline's ongoing-generative character, not integration's gatekeeping one. Note: 'AO_PFM' here is this OTTOBOT/victorb-account agent's own label, distinct from (though same-named as) this identity's own AO_PFM tier designation -- a real naming collision across accounts, not the same entity.",
       "provenance": [
-        "session JSONL first-line timestamp, e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d.jsonl"
+        "session JSONL first-line timestamp, e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d.jsonl",
+        "this identity's own session JSONL, line 1829 (2026-07-07T21:43:32.323Z)"
       ]
     },
     {

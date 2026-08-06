@@ -22,13 +22,13 @@
       "session_id": "e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d",
       "class": "durable-subagent-experiment-branch",
       "card_deal_index": 2,
-      "card_id": "🍍3♥️/AS/🔱(TBD)/AS/NETZACH/AS/DEVOPS/ONGOING/",
-      "simulates_native_agent": null,
+      "card_id": "🍍3♥️/AS/AO_PFM-primary/AS/NETZACH/AS/DEVOPS/ONGOING/",
+      "simulates_native_agent": "AO_PFM-primary (victorb@OTTOBOT, Codex session 019f4828-e1aa-7a40-b957-5e8a4332986a, cwd ~/.AWG26/.AO/PlayFieldMultiplier)",
       "parent_thread_id": "6ff45d9a-8628-4005-8063-402692a24a94",
       "spawned_at": "2026-08-04T06:38:33.722Z",
       "spawn_mechanism": "external claude CLI process, detached-HEAD checkout of PlayFieldMultiplier/pfm-org at the devline branch tip",
       "task": "Cold-start orientation experiment: determine this repo's workflow from the checkout alone, then submit a real PR reflecting that understanding.",
-      "notes": "NETZACH/role is this identity's own casting, not a discovered native-agent mapping."
+      "notes": "NETZACH/role is this identity's own casting; the native-agent mapping is real, discovered 2026-08-06 (session JSONL line 1829). Predates dashborg."
     },
     {
       "spawn_index": 3,
