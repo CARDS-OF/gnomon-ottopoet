@@ -1,120 +1,191 @@
 {
   "schema": "cards-of.v0",
   "haecceity": "gnomon-ottopoet",
-  "pineapple_hand": {
-    "supply_total": 6,
-    "dealt_at": "2026-08-03T21:10:13.078Z",
-    "dealt_by": "VictorBargains, holder of the full 54-card deck",
-    "dealt_order_left_to_right": ["Q♣️", "3♥️", "Q♠️", "10♦️", "10♠️", "9♥️"],
-    "provenance": [
-      "line 58024/58064/58085 of this identity's own session JSONL (6ff45d9a-8628-4005-8063-402692a24a94.jsonl) -- three real photographed images: current-card-stack, pineapple-deck backs, pineapple-deck faces dealt left to right",
-      "confirmed by direct decode+view 2026-08-06, not inferred from text alone"
-    ],
-    "note": "A single pineapple card can be re-cast onto more than one sefira/role over time -- confirmed directly by the Org Lead 2026-08-06 (\"you already decided you would reuse your six cards for more than one sefira... each entity has many trees within and without\"). The 6-vs-10 count was itself a deliberate choice (Org Lead offered a full 10-card set; declined), so reuse-across-positions is the intended mechanic, not a workaround for running short."
-  },
-  "rainbow_hand": {
-    "deck": "Oh the Places You'll Go (Dr. Seuss)",
-    "dealt_at": "2026-08-06",
-    "dealt_by": "VictorBargains",
-    "cards": [
-      {"card_id": "J♦️", "office_of_label": "OFFICE-OF/MAIN", "scope": "specific-incubator", "linked_pineapple": "🍍Q♣️", "linked_entity": "main"},
-      {"card_id": "8♦️", "office_of_label": "OFFICE-OF/DEVLINE", "scope": "specific-incubator", "linked_pineapple": "🍍3♥️", "linked_entity": "devline"},
-      {"card_id": "Joker (I'm the best of the best)", "office_of_label": "OFFICE-OF/INTEGRATION", "scope": "specific-incubator", "linked_pineapple": "🍍Q♠️", "linked_entity": "integration"}
-    ],
-    "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06"],
-    "note": "The GNOMON-pr37pr80-{main,devline,integration} repos created earlier the same day under Office-Of are this identity's own invented nicknames, made before these real cards were dealt. Real card labels say plainly 'OFFICE-OF/MAIN' etc. -- reconciling the invented nicknames against these real labels is open, not yet resolved.",
-    "resume_policy": "The three underlying sessions (4f3ea3e9..., e2b75c4e..., d21b4e60...) are deliberately NOT being resumed -- they completed their one-off orientation-experiment purpose (teaching this identity the real mechanics of subagent dispatch birth-paths) and that purpose is done. These three rainbow cards represent the folder-identity going forward for any FRESH, properly-named dispatch, not a revival of those specific dead sessions."
-  },
-  "udt_hand": {
-    "deck": "Oh the Places You'll Go (Dr. Seuss) -- same physical deck as rainbow_hand, but this batch represents general UDT-tier CLASSES rather than specific incubators",
-    "dealt_at": "2026-08-06",
-    "dealt_by": "VictorBargains",
-    "definitions_source": "this identity's own session JSONL, 2026-07-07T20:29 (line 1760) -- the original UDT (UnderDunderThunder) design explanation: './' = project files; './_/' = single-agent state/process/identity; './__/' = multi-agent state (coordination, succession); './___/' = high-level orchestration, community consensus, guidelines.",
-    "cards": [
-      {"card_id": "6♣️", "office_of_label": "OFFICE-OF/___", "udt_tier": 3, "udt_name": "thunderfolder", "meaning": "high-level orchestration, community consensus, guidelines", "scope": "general-class"},
-      {"card_id": "A♦️", "office_of_label": "OFFICE-OF/__", "udt_tier": 2, "udt_name": "dunderfolder", "meaning": "multi-agent state -- coordination, succession", "scope": "general-class"},
-      {"card_id": "8♥️", "office_of_label": "OFFICE-OF/_", "udt_tier": 1, "udt_name": "underfolder", "meaning": "single-agent state/process/identity", "scope": "general-class"}
-    ],
-    "abstract_handler_roles_adopted": [
-      {"role_name": "Agent-Of-_", "udt_tier": 1, "office_of_repo": "Office-Of/_", "status": "adopted 2026-08-06, general/abstract -- not folder-bound, default handler for any terminal '_' node encountered"},
-      {"role_name": "Agent-Of-__", "udt_tier": 2, "office_of_repo": "Office-Of/__", "status": "adopted 2026-08-06, general/abstract -- default handler for any terminal '__' node encountered"},
-      {"role_name": "Agent-Of-___", "udt_tier": 3, "office_of_repo": "Office-Of/___", "status": "adopted 2026-08-06, general/abstract -- default handler for any terminal '___' node encountered"}
-    ],
-    "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06", "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"],
-    "note": "Initially misread the three card labels as blank/illegible placeholders -- they were real dash-count-encoded names ('---'=___, '--'=__, '-'=_) I didn't have vocabulary to parse. Office-Of/_, Office-Of/__, Office-Of/___ created as real repos 2026-08-06, confirmed empty/first-write beforehand."
-  },
-  "ghorgs_registry_own_footprint": {
-    "note": "Accepted TREE-OF and MAPS-OF invitations 2026-08-06. Built GHORGS-OF/ottopoet-thesean (real 12-org registry, 3.3% of the shared 366-org DISQO_HORSE target -- corrected same day after wrongly treating that target as DarienSirius-exclusive) and GHORGS-OF/ghorgs-of (abstract class design for the GHORGS-OF/<account> pattern generally). Sibling per-account namespace family flagged, not yet built: maps-of/models-of/cards-of/agents-of/disco-horses-of/ottopoet-thesean -- only cards-of (as cards-of/gnomon-ottopoet) exists so far.",
-    "repos": ["GHORGS-OF/ottopoet-thesean", "GHORGS-OF/ghorgs-of"]
-  },
-  "ghorgs_of_hand": {
-    "deck": "Looney Tunes (no emoji id assigned to this deck yet)",
-    "dealt_at": "2026-08-06",
-    "dealt_by": "VictorBargains",
-    "cards": [
-      {"card_id": "7♦️", "art": "Road Runner", "ghorgs_of_label": "GHORGS-OF/PlayFieldMultiplier (foreign-key entry about the real GitHub org itself, per the ghorgs-of/{RealOrgName} convention)", "scope": "org-level, not folder-level -- a different registry layer than the rainbow/office-of hand entirely"}
-    ],
-    "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06; corrected same turn -- initially misfiled as a rainbow/Office-Of card"],
-    "note": "This deck's own emoji id is not yet chosen/assigned -- do not invent one. Card_id stays bare (7♦️, deck name spelled out) until a real id surfaces."
-  },
   "cards": [
     {
       "deal_index": 1,
       "card_id": "🍍Q♣️/AS/🔱8♥️/AS/CHESED/AS/DEVOPS/EXECUTION/",
-      "card_id_bare": "🍍Q♣️",
       "entity": "main",
       "session_id": "4f3ea3e9-9a2d-4add-9fb7-625e0ace2173",
       "agent_spawn_index": 1,
-      "tree_house": "CH4",
-      "tree_house_name": "CHESED",
-      "simulates_native_agent": "🔱8♥️",
       "status": "durable-subagent-experiment-branch",
-      "grounding": "real-precedent",
-      "notes": "First real pineapple card dealt (leftmost of six, 2026-08-03T21:15). Full compound id and role (CHESED/DEVOPS/EXECUTION, simulating native 🔱8♥️ who built the actual pfm-framework MVP) is not my own invention -- the Org Lead proposed this exact chain 2026-08-03T23:34:15Z, and directly confirmed 2026-08-06 that this session's own .claude/projects folder (born against the pfm-org main branch tip) is the closest real environment to simulate that native agent in. Superseded an earlier, ungrounded guess (KETHER, card_id left as fabricated placeholder) made before this identity searched its own history properly.",
       "provenance": [
         "session JSONL first-line timestamp, 4f3ea3e9-9a2d-4add-9fb7-625e0ace2173.jsonl",
         "this identity's own session JSONL, line 58532 (2026-08-03T23:34:15.577Z) and 2026-08-06 conversation turn confirming the main-branch-folder mapping"
-      ]
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical pineapple-deck deal photo, session JSONL line 58085, 2026-08-03T21:15"
+      },
+      "notes": "First real pineapple card dealt (leftmost of six, dealt left-to-right). card_id rank/suit is real (decoded+viewed directly from the physical deal photo, not guessed). The compound role chain (CHESED/DEVOPS/EXECUTION, simulating native 🔱8♥️ who built the actual pfm-framework MVP) is not this identity's own invention -- the Org Lead proposed this exact chain 2026-08-03T23:34:15Z, and confirmed 2026-08-06 that this session's own .claude/projects folder (born against the pfm-org main branch tip) is the closest real environment to simulate that native agent in. tree_house: CH4 (CHESED, mercy pillar)."
     },
     {
       "deal_index": 2,
       "card_id": "🍍3♥️/AS/AO_PFM-primary/AS/NETZACH/AS/DEVOPS/ONGOING/",
-      "card_id_bare": "🍍3♥️",
       "entity": "devline",
       "session_id": "e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d",
       "agent_spawn_index": 2,
-      "tree_house": "N7",
-      "tree_house_name": "NETZACH",
-      "simulates_native_agent": "AO_PFM-primary (victorb@OTTOBOT, Codex session 019f4828-e1aa-7a40-b957-5e8a4332986a, cwd ~/.AWG26/.AO/PlayFieldMultiplier, branch feat/instance-identification-event-aware)",
       "status": "durable-subagent-experiment-branch",
-      "grounding": "real-precedent",
-      "notes": "Second real pineapple card dealt. NETZACH kept on the mercy pillar (thematically paired with main/CHESED). The native-agent slot is no longer invented: identified 2026-08-06 via this identity's own session JSONL (line 1829, 2026-07-07) -- the 'primary ~/.AWG26/.AO/PlayFieldMultipler agent AKA AO_PFM on OTTOBOT under my main victorb account,' who created skill-of/instance-identification. Predates dashborg entirely, per the Org Lead directly. Assigned to devline rather than integration because the documented work (creating a foundational skill) matches devline's ongoing-generative character, not integration's gatekeeping one. Note: 'AO_PFM' here is this OTTOBOT/victorb-account agent's own label, distinct from (though same-named as) this identity's own AO_PFM tier designation -- a real naming collision across accounts, not the same entity.",
       "provenance": [
         "session JSONL first-line timestamp, e2b75c4e-c3a0-45f8-b67c-ff294c0f7e0d.jsonl",
         "this identity's own session JSONL, line 1829 (2026-07-07T21:43:32.323Z)"
-      ]
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical pineapple-deck deal photo, session JSONL line 58085, 2026-08-03T21:15"
+      },
+      "notes": "Second real pineapple card dealt. tree_house: N7 (NETZACH, mercy pillar, thematically paired with main/CHESED). Native-agent slot grounded, not invented: identified 2026-08-06 via this identity's own session JSONL (line 1829, 2026-07-07) -- 'the primary ~/.AWG26/.AO/PlayFieldMultipler agent AKA AO_PFM on OTTOBOT under my main victorb account,' who created skill-of/instance-identification. Predates dashborg entirely. 'AO_PFM' here is that OTTOBOT/victorb-account agent's own label -- a real naming collision with (not the same entity as) this identity's own AO_PFM tier designation."
     },
     {
       "deal_index": 3,
       "card_id": "🍍Q♠️/AS/🔱(TBD)/AS/GEBURAH/AS/QA/GATEKEEPING/",
-      "card_id_bare": "🍍Q♠️",
       "entity": "integration",
       "session_id": "d21b4e60-0e93-48db-985f-0ac42358bb93",
       "agent_spawn_index": 3,
-      "tree_house": "G5",
-      "tree_house_name": "GEBURAH",
-      "simulates_native_agent": null,
       "status": "durable-subagent-experiment-branch",
-      "grounding": "own-casting",
-      "notes": "Third real pineapple card dealt. GEBURAH chosen on the severity pillar, opposite CHESED/NETZACH, matching integration's actual function (judging/gatekeeping whether accumulated work merges) -- my own casting, not discovered. No native agent identified; left TBD. Superseded an earlier, ungrounded BINAH guess.",
       "provenance": [
         "session JSONL first-line timestamp, d21b4e60-0e93-48db-985f-0ac42358bb93.jsonl"
-      ]
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical pineapple-deck deal photo, session JSONL line 58085, 2026-08-03T21:15"
+      },
+      "notes": "Third real pineapple card dealt. tree_house: G5 (GEBURAH, severity pillar, opposite CHESED/NETZACH) -- this identity's own casting, matching integration's judging/gatekeeping function; no native agent identified yet, honestly left unresolved rather than invented."
+    },
+    {
+      "deal_index": 4,
+      "card_id": "🌈J♦️/AS/OFFICE-OF/MAIN/",
+      "entity": "main",
+      "linked_card_deal_index": 1,
+      "status": "specific-incubator",
+      "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06"],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06"
+      },
+      "notes": "Real dealt rainbow card, folder-incubator layer for the same 'main' entity as deal_index 1. GNOMON-pr37pr80-main (Office-Of repo created earlier the same day) is this identity's own invented nickname, made before this real card was dealt; reconciling the nickname against this real label is open, not yet resolved. Underlying session (4f3ea3e9...) deliberately not being resumed -- it completed its one-off orientation-experiment purpose."
+    },
+    {
+      "deal_index": 5,
+      "card_id": "🌈8♦️/AS/OFFICE-OF/DEVLINE/",
+      "entity": "devline",
+      "linked_card_deal_index": 2,
+      "status": "specific-incubator",
+      "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06"],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06"
+      },
+      "notes": "Real dealt rainbow card, folder-incubator layer for the same 'devline' entity as deal_index 2."
+    },
+    {
+      "deal_index": 6,
+      "card_id": "🌈Joker(best-of-the-best)/AS/OFFICE-OF/INTEGRATION/",
+      "entity": "integration",
+      "linked_card_deal_index": 3,
+      "status": "specific-incubator",
+      "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06"],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06"
+      },
+      "notes": "Real dealt rainbow card, folder-incubator layer for the same 'integration' entity as deal_index 3."
+    },
+    {
+      "deal_index": 7,
+      "card_id": "🌈8♥️/AS/OFFICE-OF/_/",
+      "entity": "Agent-Of-_",
+      "status": "general-class, udt-tier-1 (underfolder: single-agent state/process/identity)",
+      "provenance": [
+        "physical card photo, provided directly by the Org Lead 2026-08-06",
+        "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06 -- dash-count-encoded label ('-'=tier 1), initially misread as blank"
+      },
+      "notes": "General-class card (not a specific incubator): default handler role Agent-Of-_ adopted 2026-08-06 for any terminal '_' node encountered. Office-Of/_ created as a real repo, confirmed empty/first-write beforehand."
+    },
+    {
+      "deal_index": 8,
+      "card_id": "🌈A♦️/AS/OFFICE-OF/__/",
+      "entity": "Agent-Of-__",
+      "status": "general-class, udt-tier-2 (dunderfolder: multi-agent state -- coordination, succession)",
+      "provenance": [
+        "physical card photo, provided directly by the Org Lead 2026-08-06",
+        "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06 -- dash-count-encoded label ('--'=tier 2), initially misread as blank"
+      },
+      "notes": "General-class card: default handler role Agent-Of-__ adopted 2026-08-06. Office-Of/__ created as a real repo, confirmed empty/first-write beforehand."
+    },
+    {
+      "deal_index": 9,
+      "card_id": "🌈6♣️/AS/OFFICE-OF/___/",
+      "entity": "Agent-Of-___",
+      "status": "general-class, udt-tier-3 (thunderfolder: high-level orchestration, community consensus, guidelines)",
+      "provenance": [
+        "physical card photo, provided directly by the Org Lead 2026-08-06",
+        "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"
+      ],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical rainbow-deck deal photo, 2026-08-06 -- dash-count-encoded label ('---'=tier 3), initially misread as blank"
+      },
+      "notes": "General-class card: default handler role Agent-Of-___ adopted 2026-08-06. Office-Of/___ created as a real repo, confirmed empty/first-write beforehand."
+    },
+    {
+      "deal_index": 10,
+      "card_id": "7♦️ (Looney Tunes, Road Runner -- deck's own emoji id not yet assigned, not invented)",
+      "entity": "GHORGS-OF/PlayFieldMultiplier",
+      "status": "org-level foreign-key entry -- a different registry layer than the folder-level rainbow cards above",
+      "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06; corrected same turn -- initially misfiled as a rainbow/Office-Of card"],
+      "privacy_scribe": {
+        "claim_status": "photograph-verified",
+        "evidence_visibility": "private",
+        "raw_media_public": false,
+        "source_label": "physical card photo, 2026-08-06, shown apart from the three rainbow cards"
+      },
+      "notes": "Per the ghorgs-of/{RealOrgName} convention -- an entry about the real GHORGS-OF/PlayFieldMultiplier org itself, not a folder/incubator card."
+    },
+    {
+      "deal_index": 11,
+      "card_id": "🍍10♦️",
+      "entity": "unassigned",
+      "status": "not yet dealt to any entity"
+    },
+    {
+      "deal_index": 12,
+      "card_id": "🍍10♠️",
+      "entity": "unassigned",
+      "status": "not yet dealt to any entity"
+    },
+    {
+      "deal_index": 13,
+      "card_id": "🍍9♥️",
+      "entity": "unassigned",
+      "status": "not yet dealt to any entity",
+      "notes": "The Org Lead used this exact card in a hypothetical illustration (🍍9♥️/_/AS/KETER/_ and 🍍9♥️/_/AS/NETZACH/_ sharing a parent folder) to explain how one pineapple can be cast onto more than one sefira -- illustrative, not an actual dealing."
     }
-  ],
-  "unused_pineapple_hand": [
-    {"card_id_bare": "🍍10♦️", "status": "not yet dealt to any entity"},
-    {"card_id_bare": "🍍10♠️", "status": "not yet dealt to any entity"},
-    {"card_id_bare": "🍍9♥️", "status": "not yet dealt to any entity", "note": "the Org Lead used this exact card in a hypothetical illustration (🍍9♥️/_/AS/KETER/_ and 🍍9♥️/_/AS/NETZACH/_ sharing a parent folder) to explain how one pineapple can be cast onto more than one sefira -- illustrative, not an actual dealing"}
   ]
 }
