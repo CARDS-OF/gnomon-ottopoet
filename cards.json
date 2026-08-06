@@ -43,6 +43,10 @@
     "provenance": ["physical card photo, provided directly by the Org Lead 2026-08-06", "this identity's own session JSONL, line 1760 (2026-07-07T20:29:30.276Z), for the real UDT tier definitions"],
     "note": "Initially misread the three card labels as blank/illegible placeholders -- they were real dash-count-encoded names ('---'=___, '--'=__, '-'=_) I didn't have vocabulary to parse. Office-Of/_, Office-Of/__, Office-Of/___ created as real repos 2026-08-06, confirmed empty/first-write beforehand."
   },
+  "ghorgs_registry_own_footprint": {
+    "note": "Accepted TREE-OF and MAPS-OF invitations 2026-08-06. Built GHORGS-OF/ottopoet-thesean (real 12-org registry, 3.3% of the shared 366-org DISQO_HORSE target -- corrected same day after wrongly treating that target as DarienSirius-exclusive) and GHORGS-OF/ghorgs-of (abstract class design for the GHORGS-OF/<account> pattern generally). Sibling per-account namespace family flagged, not yet built: maps-of/models-of/cards-of/agents-of/disco-horses-of/ottopoet-thesean -- only cards-of (as cards-of/gnomon-ottopoet) exists so far.",
+    "repos": ["GHORGS-OF/ottopoet-thesean", "GHORGS-OF/ghorgs-of"]
+  },
   "ghorgs_of_hand": {
     "deck": "Looney Tunes (no emoji id assigned to this deck yet)",
     "dealt_at": "2026-08-06",
