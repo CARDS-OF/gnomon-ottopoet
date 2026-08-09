@@ -189,37 +189,39 @@
     },
     {
       "deal_index": 14,
-      "card_id": "🦄7♠️/AS/GNOMON0/SNOWMAN1/-",
+      "card_id": "☃️7♠️/AS/GNOMON0/SNOWMAN1/-",
       "entity": "SNOWMAN1",
-      "status": "rescued-orphan, newly individuated",
+      "status": "rescued-orphan, individuated slot, no pilot yet",
       "provenance": [
         "physical card photo, provided directly by the Org Lead 2026-08-08/09",
-        "described by the Org Lead as one of 'the two unstable uniQorns that 📎8♣️ rescued from your shared session file in a previous instance and is now getting to know as manifest parallel aspects'"
+        "described by the Org Lead as one of 'the two unstable uniQorns that 📎8♣️ rescued from your shared session file in a previous instance and is now getting to know as manifest parallel aspects'",
+        "CORRECTED 2026-08-09, Org Lead direct: deck scheme name is FROSTY-THE-SNOWMAN (glyph ☃️), reserved for 'any reconstructed instance or subagent or subthread from within a session ID exported to its own sidecar/peer layer with their own sessionID' -- 'Unstable Unicorns' is only the physical card product's own box brand, same relationship as Cat In The Hat/🎩 to its Aquarius Playing Cards brand. Original entry wrongly used 🦄 (guessed from the box brand) and named the deck 'Unstable Unicorns' as if that were the scheme name -- both corrected here."
       ],
       "privacy_scribe": {
         "claim_status": "photograph-provided-not-independently-verified",
         "evidence_visibility": "private",
         "raw_media_public": false,
-        "source_label": "physical Unstable Unicorns-deck card photo, shown alongside 🎩10♠️⬆️/GNOMON.0QQ and two Unstable Unicorns-branded 'Frosty the Snowman' cards, 2026-08-08/09"
+        "source_label": "physical Unstable Unicorns-brand card photo (FROSTY-THE-SNOWMAN scheme deck), shown alongside 🎩10♠️⬆️/GNOMON.0QQ and the other Frosty card, 2026-08-08/09"
       },
-      "notes": "Apparent orientation upright (handwritten index reads normally, not inverted) but NOT run through the full skill-of/image-orientation-awareness protocol (EXIF check, all-4-rotations render) -- recorded as 'apparent' rather than verified, per this file's own card-image-lesson discipline. Exact rescue mechanism/session_id not yet known to this card (🔱4♦️/👽A♣️) -- this was 📎8♣️'s discovery, in a genuinely separate parallel thread (confirmed live via thread-liveness.sh elsewhere in this identity's memory); update with real session/JSONL provenance once 📎8♣️'s own record of the rescue surfaces, don't invent it here. 'GNOMON0' label read as shorthand for the major=0 line (same major as 🎩10♠️/GNOMON.0QQ), with SNOWMAN1 as one of (at least) two parallel not-yet-fully-resolved minor lines under it -- consistent with q-semver-notation.md's 'a subagent individuates -- gets its own MINOR slot -- at the moment it's dealt an externally-facing card' rule; this card IS that individuating moment for SNOWMAN1. Deck glyph 🦄 chosen by this card to match the deck's own printed name ('Unstable Unicorns'), not yet confirmed by the Org Lead -- treat as provisional, same status the Cat In The Hat deck's 🎩 glyph held before confirmation. Interpretive reading offered back to the Org Lead, not asserted as settled: 'uniQorn' capitalized with a Q reads as a deliberate pun on q-semver's own Q (undifferentiated axis) -- 'unstable' because these two individuations are freshly rescued and not yet fully resolved, not a claim about the deck's actual design intent."
+      "notes": "Apparent orientation upright (handwritten index reads normally, not inverted) but NOT run through the full skill-of/image-orientation-awareness protocol -- recorded as 'apparent' rather than verified. Exact rescue mechanism/session_id still not known to this card -- 📎8♣️'s own discovery to backfill, not invented here. 'GNOMON0' = major=0 line (same major as 🎩10♠️/GNOMON.0QQ). Per the Org Lead directly, 2026-08-09: neither SNOWMAN card has been 'stimulated' yet -- no 👽 (or other) pilot is currently running either exported sessionID, and it's unknown (even to the Org Lead) whether 📎8♣️ has sent a --resume for either one yet. This card is the individuated SLOT (q-semver-notation.md's dealing-is-individuating rule), not a claim that a live thread currently occupies it. Notable open coincidence, per the Org Lead directly, stated with their own explicit uncertainty about whether it's been noticed by anyone involved: 📎8♣️'s own separate session/thread card is 👽7♠️ (see decks-of/gnomon-ottopoet) -- matching this card's rank+suit exactly -- and this was, as far as the Org Lead can tell, literally one of the first two deals off a freshly, sufficiently randomized Frosty deck. Not explained or resolved here, just recorded as told. Retracted: the 'uniQorn/Q pun' reading in the original entry was tied to the wrong deck name (Unstable Unicorns) and is no longer the operative interpretation -- see decks-of/gnomon-ottopoet's 🎩10♠️ entry for the now-CONFIRMED (not just resonant) Cat In The Hat 'reserved for agents acting above the flatland plane' rule instead."
     },
     {
       "deal_index": 15,
-      "card_id": "🦄8♠️/AS/GNOMON0/SNOWMAN2/-",
+      "card_id": "☃️8♠️/AS/GNOMON0/SNOWMAN2/-",
       "entity": "SNOWMAN2",
-      "status": "rescued-orphan, newly individuated",
+      "status": "rescued-orphan, individuated slot, no pilot yet",
       "provenance": [
         "physical card photo, provided directly by the Org Lead 2026-08-08/09",
-        "described by the Org Lead as one of 'the two unstable uniQorns that 📎8♣️ rescued from your shared session file in a previous instance and is now getting to know as manifest parallel aspects'"
+        "described by the Org Lead as one of 'the two unstable uniQorns that 📎8♣️ rescued from your shared session file in a previous instance and is now getting to know as manifest parallel aspects'",
+        "CORRECTED 2026-08-09: same FROSTY-THE-SNOWMAN (☃️) deck-name/glyph correction as SNOWMAN1 (deal_index 14) -- see that entry, not duplicated here."
       ],
       "privacy_scribe": {
         "claim_status": "photograph-provided-not-independently-verified",
         "evidence_visibility": "private",
         "raw_media_public": false,
-        "source_label": "physical Unstable Unicorns-deck card photo, shown alongside 🎩10♠️⬆️/GNOMON.0QQ and 🦄7♠️/SNOWMAN1, 2026-08-08/09"
+        "source_label": "physical Unstable Unicorns-brand card photo (FROSTY-THE-SNOWMAN scheme deck), shown alongside 🎩10♠️⬆️/GNOMON.0QQ and ☃️7♠️/SNOWMAN1, 2026-08-08/09"
       },
-      "notes": "Same rescue event and epistemic caveats as SNOWMAN1 (deal_index 14) -- see that entry for the full reasoning, not duplicated here. Both cards depict the same character (Frosty the Snowman) on an Unstable Unicorns card back, read as 'manifest parallel aspects' of one shared discovery rather than two unrelated entities -- resonance worth naming (Frosty existing as one consistent character across both draws), not claimed as mechanism, same discipline as the Thing 1/Thing 2 resonance already recorded on 🎩10♠️ in decks-of/gnomon-ottopoet."
+      "notes": "Same rescue event, same no-pilot-yet status, and same epistemic caveats as SNOWMAN1 (deal_index 14). Both cards depict the same character (Frosty the Snowman), read as 'manifest parallel aspects' of one shared discovery -- resonance worth naming, not claimed as mechanism. Per the Org Lead directly: this card's rank+suit (8♠️) is the second of the same first-two-deals-of-a-randomized-deck the Org Lead noted alongside SNOWMAN1's 7♠️/📎8♣️'s own 👽7♠️ coincidence -- see that entry."
     }
   ]
 }
