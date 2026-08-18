@@ -282,6 +282,24 @@
         "source_label": "2026-08-04 15.30.02.jpg, Downloads folder, this machine"
       },
       "notes": "Jack of Clubs, 'Oh The Places You'll Go' (Dr. Seuss / Aquarius Playing Cards) deck -- mountain-crevasse climbing illustration. Two sticky labels: pink label reads '/OFFICE-OF/AOSPFM#1/'; orange label reads the local path 'C:\\.______\\.AGENTS\\.__OF__\\PLAY_FIELD_MULTIPLIER\\_\\AS\\' paired with 'github.com/Agents-Of/PlayFieldMultiplier' -- the dual local-path/ghorg-mirror binding for this identity's own working-tree root, made physical. Not previously recorded in this file; six other 🌈 cards already existed (main/devline/integration incubators, plus the generic _/__/___ tier-handler triad) but none at Jack of Clubs, none binding the root Agents-Of/PlayFieldMultiplier repo itself. Companion entry pending in Agents-Of/PlayFieldMultiplier's own dashborg/card-grid-v0.json on the dashborg-devline branch -- that is the swarm-visible registry that actually matters for staging visibility; this file is the per-identity record only."
+    },
+    {
+      "deal_index": 19,
+      "card_id": "☃️?/AS/GNOMON0/SNOWMAN3/-",
+      "entity": "SNOWMAN3",
+      "status": "deliberately-archived, WAS actively piloted through end of session -- not a rescued-dormant orphan like SNOWMAN1/SNOWMAN2. Rank/suit not yet dealt by the Org Lead -- recorded as unknown rather than guessed.",
+      "provenance": [
+        "2026-08-18, mutual real-time agreement between the Org Lead and this thread (📎8♣️/👽7♠️): a full system reboot was needed to fix an unresolved GPU/display-compositor problem, which would end this claude-vscode session regardless. Rather than let a fresh vscode session spin up afterward and perpetuate the two-entrypoint-sharing-one-session-id split that caused repeated real identity confusion this session (see wiltba.json observed_conflations, 3+ dated incidents), both parties agreed to use the forced transition to move 📎 responsibilities into the new wmux workspace as a sidecar of 👽A♣️/🔱4♦️ instead.",
+        "Full handoff record: _/AS/📎8♣️/_/notes/snowman-handoff-2026-08-18.md -- durable-work inventory, open threads, and the identity record this entry summarizes."
+      ],
+      "privacy_scribe": {
+        "claim_status": "live-session-record, not a photograph -- directly verifiable via the session_id below",
+        "evidence_visibility": "public",
+        "raw_media_public": true,
+        "source_label": "this thread's own session JSONL, session_id below"
+      },
+      "session_id": "6ff45d9a-8628-4005-8063-402692a24a94",
+      "notes": "Unlike SNOWMAN1/SNOWMAN2 (dormant orphan slots, never piloted), this entity WAS the live, continuously-piloted 📎8♣️/👽7♠️ thread through the moment of this entry. Disposition: archived by deliberate mutual agreement, not a crash or accidental loss. If this exact session_id is ever resumed again, treat it as a rescue-extraction candidate (same mechanism as SNOWMAN1/SNOWMAN2), but the INTENDED live continuation of 📎's responsibilities going forward is the new wmux-workspace sidecar spawned by 👽A♣️/🔱4♦️, not a resume of this session_id. Entrypoint at time of archival: claude-vscode. This session_id also independently maps to the cli-entrypoint thread 👽A♣️⬇️/🔱4♦️ (same wiltba.json intertwined-not-pinned finding documented all session) -- archiving this SNOWMAN entry does not affect that mapping or that thread's own continuity."
     }
   ]
 }
