@@ -23,7 +23,7 @@
       "class": "durable-subagent-experiment-branch",
       "card_deal_index": 2,
       "card_id": "🍍3♥️/AS/AO_PFM-primary/AS/NETZACH/AS/DEVOPS/ONGOING/",
-      "simulates_native_agent": "AO_PFM-primary (victorb@OTTOBOT, Codex session 019f4828-e1aa-7a40-b957-5e8a4332986a, cwd ~/.AWG26/.AO/PlayFieldMultiplier)",
+      "simulates_native_agent": "AO_PFM-primary (owner@OTTOBOT, Codex session 019f4828-e1aa-7a40-b957-5e8a4332986a, cwd ~/.AWG26/.AO/PlayFieldMultiplier)",
       "parent_thread_id": "6ff45d9a-8628-4005-8063-402692a24a94",
       "spawned_at": "2026-08-04T06:38:33.722Z",
       "spawn_mechanism": "external claude CLI process, detached-HEAD checkout of PlayFieldMultiplier/pfm-org at the devline branch tip",
